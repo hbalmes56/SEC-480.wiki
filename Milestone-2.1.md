@@ -236,3 +236,7 @@ https://tinyurl.com/480sysprep
 ### Verify domain admin account
 
 `Get-ADUser -Identity "yourname-adm" -Properties MemberOf`
+
+***
+
+### END OF LAB
