@@ -12,10 +12,14 @@ This is a continuation milestone 3 where we will finish updating vSphere and con
 
 <img width="617" height="142" alt="{158CA4D8-0E28-4D0B-AE4E-15A3CC16BE33}" src="https://github.com/user-attachments/assets/7c2a7f81-6508-47c0-9eb3-69863f88db0a" />
 
+***
+
  - In vCenter, go to Administration/Single Sign On/Configuration
  - Active Directory Domain and Join AD. Enter user.local (hadley.local) and enter the administrator username
 
 <img width="605" height="357" alt="{17A61233-C29E-4E69-B759-F6E67FE3B4B9}" src="https://github.com/user-attachments/assets/1321e5ad-cddb-4f6b-9680-d08fa6cbf30b" />
+
+***
 
  - Go back to Administration/Single Sign On/Configuration and add USER.LOCAL (HADLEY.LOCAL) domain
  - Administration/Access Control/Global Permissions/Add, select your domain, and add your user as an administrator.
