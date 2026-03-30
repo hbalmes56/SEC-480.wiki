@@ -5,3 +5,8 @@ In a previous milestone, we installed powershell and powercli and accessed vsphe
 Powershell/PowerCLI is the mechanism we use to deploy and configure the virtual machine and its hardware. We can also do some interesting things through the VMWare Tools guest integration.
 
 ***
+
+## Installing VSCode 
+
+
+
