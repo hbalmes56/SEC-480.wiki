@@ -8,24 +8,24 @@ Powershell/PowerCLI is the mechanism we use to deploy and configure the virtual 
 
 ## Installing VSCode 
 
- - go into a pwsh terminal by typing pwsh in the terminal line
- - sudo snap install code --classic
+ - go into a powershell terminal by typing `pwsh` in the terminal line
+ - `sudo snap install code --classic`
 
 ***
 
 ## Installing GIT
 
- - git config --global user.name "hbalmes56"
- - git config --global user.email "hadley-rae.balmes@mymail.champlain.edu"
- - cd ~
- - git clone https://github.com/hbalmes56/SEC-480.git
- - cd /SEC-480
- - ssh-keygen -t ed25519 -C "hadley-rae.balmes@mymail.champlain.edu"
- - cat ~/.ssh/id_ed25519.pub
- - git remote set-url origin git@github.com:hbalmes56/SEC-480.git
- - git add .
- - git commit -m
- - git push
+ - `git config --global user.name "hbalmes56"`
+ - `git config --global user.email "hadley-rae.balmes@mymail.champlain.edu"`
+ - `cd ~`
+ - `git clone https://github.com/hbalmes56/SEC-480.git`
+ - `cd /SEC-480`
+ - `ssh-keygen -t ed25519 -C "hadley-rae.balmes@mymail.champlain.edu"`
+ - `cat ~/.ssh/id_ed25519.pub`
+ - `git remote set-url origin git@github.com:hbalmes56/SEC-480.git`
+ - `git add .`
+ - `git commit -m`
+ - `git push`
 
 <img width="624" height="324" alt="image" src="https://github.com/user-attachments/assets/d8f72143-7b5f-46f3-b564-843a4bae32a5" />
 
@@ -33,13 +33,13 @@ Powershell/PowerCLI is the mechanism we use to deploy and configure the virtual 
 
 ## PowerCLI
 
- - mkdir modules
- - cd ./modules/
- - mkdir 480-utils
- - cd ./480-utils/
- - New-ModuleManifest -Path .\480-utils.psd1 -Author "seraphimgerber" -RootModule '480-utils.psm1'
- - touch 480-utils.psm1
- - exit
+ - `mkdir modules`
+ - `cd ./modules/`
+ - `mkdir 480-utils`
+ - `cd ./480-utils/`
+ - `New-ModuleManifest -Path .\480-utils.psd1 -Author "hbalmes56" -RootModule '480-utils.psm1'`
+ - `touch 480-utils.psm1`
+ - `exit`
 
 <img width="625" height="75" alt="image" src="https://github.com/user-attachments/assets/90d821bc-6db5-4a4c-b2ff-64571be4bb97" />
 
