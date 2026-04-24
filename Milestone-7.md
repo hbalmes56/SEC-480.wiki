@@ -23,11 +23,33 @@ In this module, we will be deploying 5 linux servers directly to a DHCP enabled 
 
 <img width="999" height="559" alt="image" src="https://github.com/user-attachments/assets/e984a607-fb1e-42c3-9e05-4fd42bdd47ca" />
 
+<img width="1254" height="564" alt="image" src="https://github.com/user-attachments/assets/b589eca1-0fcb-4bd3-807c-fbab1d268e56" />
 
+* Log in and install wget
+
+<img width="1281" height="62" alt="image" src="https://github.com/user-attachments/assets/a27c004a-84ee-4da7-84e6-c48ef998b172" />
+
+* Wget the sysprep script
+
+<img width="1262" height="186" alt="image" src="https://github.com/user-attachments/assets/91d321fb-cded-4a15-aec6-7d8a0518645d" />
+
+* Chmod and execute it
+
+<img width="754" height="65" alt="image" src="https://github.com/user-attachments/assets/6ff35841-6e62-47b9-ae5b-d000ae78371a" />
+
+* Take a base snapshot
+
+<img width="470" height="350" alt="image" src="https://github.com/user-attachments/assets/e437c4cf-a55a-4df2-961b-497ea065e075" />
 
 ***
 
 ## DHCP on fw-blue1 and a static (or dynamic) route on 480-fw
+
+* Add a rule on 480-fw for Bluenet
+
+<img width="713" height="180" alt="image" src="https://github.com/user-attachments/assets/8a8a1da8-e08d-459f-bdc1-155d8a455b77" />
+
+
 
 ***
 
