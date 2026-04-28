@@ -83,12 +83,43 @@ In this module, we will be deploying 5 linux servers directly to a DHCP enabled 
 
 * Create a new inventory file for the rocky boxes
 
+<img width="477" height="400" alt="image" src="https://github.com/user-attachments/assets/05386298-d225-484d-ab83-b990404eb93c" />
+
 * Create a playbook to add a public key for a deployer user, change the hostname, change the DHCP address to static, and create a sudoers drop-in file
 
+<img width="596" height="486" alt="image" src="https://github.com/user-attachments/assets/43b6dd05-8a70-4b45-ba6e-dc73286c0f71" />
+
+* Run the playbook
+
+<img width="851" height="340" alt="image" src="https://github.com/user-attachments/assets/6f3fdb1f-4be6-48e6-aab6-f1d11147ed5a" />
+
+<img width="929" height="253" alt="image" src="https://github.com/user-attachments/assets/e7e182ca-842f-4e9a-9887-6a263c332723" />
 
 ***
 
 ## Post Provisioning Ubuntu 1-2 with Ansible
+
+* Make two Ubuntu linked clones
+
+<img width="480" height="110" alt="image" src="https://github.com/user-attachments/assets/a8ea8f89-7ef6-4d88-95c5-92f6080fc2b1" />
+
+<img width="238" height="83" alt="image" src="https://github.com/user-attachments/assets/a7488da1-3519-4bb9-a4d2-20535785f7c7" />
+
+* Ensure they grabbed DHCP IPs off BlueNet
+
+<img width="544" height="181" alt="image" src="https://github.com/user-attachments/assets/c5b4c508-dc14-4587-83ca-c22019fce755" />
+
+* Write another inventory 
+
+<img width="330" height="222" alt="image" src="https://github.com/user-attachments/assets/f7caed62-c31b-4f21-b1b6-44dfef169008" />
+
+* And write another playbook
+
+<img width="615" height="194" alt="image" src="https://github.com/user-attachments/assets/52ba4a00-537d-4639-825c-9de9f32d9199" />
+
+* Run the playbook
+
+<img width="933" height="141" alt="image" src="https://github.com/user-attachments/assets/248228f8-fdc3-4332-9545-aac2669decf8" />
 
 ***
 
