@@ -49,11 +49,42 @@ In this module, we will be deploying 5 linux servers directly to a DHCP enabled 
 
 <img width="713" height="180" alt="image" src="https://github.com/user-attachments/assets/8a8a1da8-e08d-459f-bdc1-155d8a455b77" />
 
+* Create an inventory file for fw-blue1
 
+<img width="491" height="331" alt="image" src="https://github.com/user-attachments/assets/ac220045-d093-4988-af34-04541d576da4" />
+
+* Create a playbook to write commands to fw-blue1 to set up DHCP 
+
+<img width="747" height="329" alt="image" src="https://github.com/user-attachments/assets/9c1205f5-22cd-4975-bd90-cc157bcbe28e" />
+
+* Run the playbook
+
+<img width="844" height="127" alt="image" src="https://github.com/user-attachments/assets/181fe393-c570-4fa5-848a-b725e5c4870e" />
+
+<img width="939" height="162" alt="image" src="https://github.com/user-attachments/assets/55af2ed0-d4dd-4388-a905-f781d530cc5f" />
+
+*  Create 3 linked Rocky clones on the Blue network
+
+<img width="601" height="177" alt="image" src="https://github.com/user-attachments/assets/6cbbfd0d-15ce-497a-aca3-41f8520f6f73" />
+
+<img width="196" height="109" alt="image" src="https://github.com/user-attachments/assets/b0f6e8ac-d0ae-4de8-80b6-9b074ffd8aed" />
+
+* Ensure they get DHCP IPs from the BLUENET range
+
+<img width="401" height="241" alt="image" src="https://github.com/user-attachments/assets/9ea23eeb-a612-463f-a2cd-109a43e865de" />
 
 ***
 
 ## Post Provisioning Rocky-1-3 with Ansible
+
+* Create a keypair on mgmt
+
+<img width="628" height="146" alt="image" src="https://github.com/user-attachments/assets/c6cba2e3-2470-4193-84fb-d31896773048" />
+
+* Create a new inventory file for the rocky boxes
+
+* Create a playbook to add a public key for a deployer user, change the hostname, change the DHCP address to static, and create a sudoers drop-in file
+
 
 ***
 
